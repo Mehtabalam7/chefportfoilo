@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 13% 10%;
+    --foreground: 210 40% 98%;
+    --card: 220 13% 10%;
+    --card-foreground: 210 40% 98%;
+    --popover: 220 13% 10%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 220 13% 10%;
+    --secondary: 220 13% 20%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 220 13% 20%;
+    --muted-foreground: 210 40% 70%;
+    --accent: 220 13% 25%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 13% 25%;
+    --input: 220 13% 25%;
+    --ring: 210 40% 98%;
+    --radius: 0.5rem;
+    --chart-1: 220 13% 75%;
+    --chart-2: 180 50% 45%;
+    --chart-3: 0 70% 50%;
+    --chart-4: 260 60% 55%;
+    --chart-5: 120 40% 40%;
+  }
+
+  .dark {
+    --background: 220 13% 10%;
+    --foreground: 210 40% 98%;
+    --card: 220 13% 10%;
+    --card-foreground: 210 40% 98%;
+    --popover: 220 13% 10%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 220 13% 10%;
+    --secondary: 220 13% 20%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 220 13% 20%;
+    --muted-foreground: 210 40% 70%;
+    --accent: 220 13% 25%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 13% 25%;
+    --input: 220 13% 25%;
+    --ring: 210 40% 98%;
+    --chart-1: 220 13% 75%;
+    --chart-2: 180 50% 45%;
+    --chart-3: 0 70% 50%;
+    --chart-4: 260 60% 55%;
+    --chart-5: 120 40% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .animated-border-box {
+    position: relative;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+  .animated-border-box::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200%; 
+    height: 200%;
+    background: conic-gradient(
+      transparent,
+      transparent,
+      transparent,
+      hsl(var(--primary))
+    );
+    animation: rotate 4s linear infinite;
+    transform-origin: center center;
+    transform: translate(-50%, -50%);
+  }
+  .animated-border-box-inner {
+    position: relative;
+    z-index: 1;
+    background-color: hsl(var(--background));
+    border-radius: 50%;
+    overflow: hidden;
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}

@@ -1,0 +1,71 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A chef meticulously preparing a dish in a professional kitchen.",
+      "imageUrl": "https://picsum.photos/seed/hero/1920/1080",
+      "imageHint": "food preparation"
+    },
+    {
+      "id": "chef-portrait",
+      "description": "A portrait of an experienced chef.",
+      "imageUrl": "https://hsxzdgayqsxjuyrxuxkp.supabase.co/storage/v1/object/sign/firstbucket/atimage.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9iMTEyZjNjMy05OWM0LTQxMzgtOWIxZS03NzNlOWM0YTlkNGEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmaXJzdGJ1Y2tldC9hdGltYWdlLmpwZyIsImlhdCI6MTc1ODQwMzEwOCwiZXhwIjozNDI5ODExMTA4fQ.osxgJ1dzI48FBgS_hOA6kUGfOSmrcR0S4hZDQf8xDUk",
+      "imageHint": "chef portrait"
+    },
+    {
+      "id": "portfolio-1",
+      "description": "Authentic Chicken Curry",
+      "imageUrl": "https://b3067249.smushcdn.com/3067249/wp-content/uploads/2021/07/Indian-Chicken-Curry-1536x864.jpg?lossy=0&strip=1&webp=1",
+      "imageHint": "indian food"
+    },
+    {
+      "id": "portfolio-2",
+      "description": "Tandoori Platter",
+      "imageUrl": "https://images.jdmagicbox.com/justdial/icons/website/dishes/tandoori_platter.jpg",
+      "imageHint": "tandoori chicken"
+    },
+    {
+      "id": "portfolio-3",
+      "description": "Spicy Schezwan Noodles",
+      "imageUrl": "https://t4.ftcdn.net/jpg/05/62/35/69/360_F_562356997_xiBUbvdWrebPBzdhfKinYvQAaPAJnp6z.jpg",
+      "imageHint": "chinese noodles"
+    },
+    {
+      "id": "portfolio-4",
+      "description": "Chocolate Lava Cake",
+      "imageUrl": "https://wkefbybaeklskadsmwlu.supabase.co/storage/v1/object/public/Recipe%20Images/57637_hot-chocolate-lava-cake.webp",
+      "imageHint": "chocolate dessert"
+    },
+    {
+      "id": "portfolio-5",
+      "description": "Chicken Tikka Skewers",
+      "imageUrl": "https://www.shutterstock.com/image-photo/deliciously-spiced-chicken-tikka-kabab-600nw-2495838045.jpg",
+      "imageHint": "tandoor food"
+    },
+    {
+      "id": "portfolio-6",
+      "description": "Dim Sum Platter",
+      "imageUrl": "https://assets.limetray.com/assets/user_images/menus/compressed/1689957769_NewYorkCheeseandTruffleDimsum.jpg",
+      "imageHint": "chinese food"
+    },
+    {
+      "id": "blog-1",
+      "description": "Cover image for a blog post about the art of plating.",
+      "imageUrl": "https://picsum.photos/seed/b1/600/400",
+      "imageHint": "food plating"
+    },
+    {
+      "id": "blog-2",
+      "description": "Cover image for a blog post about seasonal ingredients.",
+      "imageUrl": "https://picsum.photos/seed/b2/600/400",
+      "imageHint": "fresh ingredients"
+    },
+    {
+      "id": "blog-3",
+      "description": "Cover image for a blog post about wine pairing.",
+      "imageUrl": "https://picsum.photos/seed/b3/600/400",
+      "imageHint": "wine pairing"
+    }
+  ]
+}

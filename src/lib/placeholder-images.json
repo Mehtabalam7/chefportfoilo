@@ -1,4 +1,3 @@
-
 {
   "placeholderImages": [
     {
@@ -10,14 +9,14 @@
     {
       "id": "chef-portrait",
       "description": "A portrait of an experienced chef.",
-      "imageUrl": "https://hsxzdgayqsxjuyrxuxkp.supabase.co/storage/v1/object/sign/firstbucket/atimage.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9iMTEyZjNjMy05OWM0LTQxMzgtOWIxZS03NzNlOWM0YTlkNGEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmaXJzdGJ1Y2tldC9hdGltYWdlLmpwZyIsImlhdCI6MTc1ODQwMzEwOCwiZXhwIjozNDI5ODExMTA4fQ.osxgJ1dzI48FBgS_hOA6kUGfOSmrcR0S4hZDQf8xDUk",
+      "imageUrl": "/atimage.jpg",
       "imageHint": "chef portrait"
     },
     {
-      "id": "portfolio-1",
-      "description": "Authentic Chicken Curry",
-      "imageUrl": "https://b3067249.smushcdn.com/3067249/wp-content/uploads/2021/07/Indian-Chicken-Curry-1536x864.jpg?lossy=0&strip=1&webp=1",
-      "imageHint": "indian food"
+      "id": "portfolio-6",
+      "description": "Biryani",
+      "imageUrl": "https://t4.ftcdn.net/jpg/09/12/10/25/360_F_912102578_dpR2r8IstjbBzQWgn2dAegf6SE2gDPNT.jpg",
+      "imageHint": "biryani"
     },
     {
       "id": "portfolio-2",
@@ -44,27 +43,27 @@
       "imageHint": "tandoor food"
     },
     {
-      "id": "portfolio-6",
-      "description": "Dim Sum Platter",
-      "imageUrl": "https://assets.limetray.com/assets/user_images/menus/compressed/1689957769_NewYorkCheeseandTruffleDimsum.jpg",
-      "imageHint": "chinese food"
+      "id": "portfolio-1",
+      "description": "Authentic Chicken Curry",
+      "imageUrl": "https://b3067249.smushcdn.com/3067249/wp-content/uploads/2021/07/Indian-Chicken-Curry-1536x864.jpg?lossy=0&strip=1&webp=1",
+      "imageHint": "indian food"
     },
     {
       "id": "blog-1",
       "description": "Cover image for a blog post about the art of plating.",
-      "imageUrl": "https://picsum.photos/seed/b1/600/400",
+      "imageUrl": "https://picsum.com/seed/b1/600/400",
       "imageHint": "food plating"
     },
     {
       "id": "blog-2",
       "description": "Cover image for a blog post about seasonal ingredients.",
-      "imageUrl": "https://picsum.photos/seed/b2/600/400",
+      "imageUrl": "https://picsum.com/seed/b2/600/400",
       "imageHint": "fresh ingredients"
     },
     {
       "id": "blog-3",
       "description": "Cover image for a blog post about wine pairing.",
-      "imageUrl": "https://picsum.photos/seed/b3/600/400",
+      "imageUrl": "https://picsum.com/seed/b3/600/400",
       "imageHint": "wine pairing"
     }
   ]

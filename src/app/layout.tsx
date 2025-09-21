@@ -3,6 +3,7 @@ import { Toaster } from '@/components/ui/toaster';
 import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import './globals.css';
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
   title: "Chef Ataullah | A Chef's Portfolio",
@@ -28,6 +29,7 @@ export default function RootLayout({
           <Footer />
         </div>
         <Toaster />
+        <SpeedInsights />
       </body>
     </html>
   );

@@ -47,7 +47,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t mt-12 pt-8 text-center text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Chef Ataullah. All Rights Reserved.
+          &copy; {new Date().getFullYear()} Chef Ataullah. All Rights Reserved. This portfolio is created by <a href="https://www.linkedin.com/in/mehtab-alam-234010254" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">Alam</a>.
         </div>
       </motion.div>
     </footer>
